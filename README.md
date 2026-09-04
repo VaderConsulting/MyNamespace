@@ -22,6 +22,10 @@ VS 2008 mixed-language working copy: MyNamespace is a VB.NET (.NET 2.0) class li
 
 Open `MyNamespace.sln` in Visual Studio.
 
+## Requirements
+
+- Visual Studio 2008, .NET Framework 2.0
+
 ## Attribution and provenance
 
 - **Assembly copyright:** Copyright ©  2008
