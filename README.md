@@ -1,6 +1,6 @@
 # MyNamespace
 
-VS 2008 mixed-language working copy: MyNamespace is a VB.NET (.NET 2.0) class library whose VB type copies My.Application, My.User, My.Computer, and My.Settings into fields and exposes sUsername and sComputername. WindowsFormsApplication1 is a C# WinForms host that constructs MyNamespace.VB on Form1_Load and reads those two strings without displaying them. Open `MyNamespace.sln`. This is a historical working copy from Dave Robinson / VaderConsulting.
+VS 2008 mixed-language working copy: MyNamespace is a VB.NET (.NET 2.0) class library whose VB type copies My.Application, My.User, My.Computer, and My.Settings into fields and exposes sUsername and sComputername. WindowsFormsApplication1 is a C# WinForms host that constructs MyNamespace.VB on Form1_Load and reads those two strings without displaying them. Open `MyNamespace.sln`. This is a historical working copy from Dave Robinson / Vader Consulting.
 
 Working copy from my Historical Dev folder.
 
@@ -11,7 +11,7 @@ Working copy from my Historical Dev folder.
 
 ## What it is
 
-VS 2008 mixed-language working copy: MyNamespace is a VB.NET (.NET 2.0) class library whose VB type copies My.Application, My.User, My.Computer, and My.Settings into fields and exposes sUsername and sComputername. WindowsFormsApplication1 is a C# WinForms host that constructs MyNamespace.VB on Form1_Load and reads those two strings without displaying them. Open `MyNamespace.sln`. This is a historical working copy from Dave Robinson / VaderConsulting.
+VS 2008 mixed-language working copy: MyNamespace is a VB.NET (.NET 2.0) class library whose VB type copies My.Application, My.User, My.Computer, and My.Settings into fields and exposes sUsername and sComputername. WindowsFormsApplication1 is a C# WinForms host that constructs MyNamespace.VB on Form1_Load and reads those two strings without displaying them. Open `MyNamespace.sln`. This is a historical working copy from Dave Robinson / Vader Consulting.
 
 ## Solution structure
 
